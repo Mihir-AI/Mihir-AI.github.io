@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mihir Digavalli | Data & AI Portfolio</title>
+  <meta name="description" content="Mihir Digavalli – Data Analyst (Risk Management) at E.ON Energy Markets and Master's student in Data & Knowledge Engineering. Power BI, SQL, Snowflake, Databricks and agentic AI." />
 
   <!-- Google Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,13 +59,7 @@
       border-bottom: 1px solid rgba(31, 41, 55, 0.9);
     }
 
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0.85rem 0;
-    }
-
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 0; }
     .nav-left { display: flex; align-items: center; gap: 0.75rem; }
 
     .logo-circle {
@@ -81,37 +76,29 @@
     .nav-title-sub { font-size: 0.8rem; color: var(--text-muted); }
 
     .nav-links { display: flex; align-items: center; gap: 1.5rem; font-size: 0.9rem; }
-
-    .nav-links a {
-      position: relative;
-      color: var(--text-muted);
-      transition: color 0.15s ease;
-    }
+    .nav-links a { position: relative; color: var(--text-muted); transition: color 0.15s ease; }
 
     .nav-links a::after {
       content: "";
       position: absolute;
-      left: 0;
-      bottom: -0.2rem;
-      width: 0;
-      height: 1px;
+      left: 0; bottom: -0.2rem;
+      width: 0; height: 1px;
       background: linear-gradient(to right, #a855f7, #4f46e5, #22d3ee);
       transition: width 0.18s ease;
     }
 
     .nav-links a:hover { color: var(--text-main); }
     .nav-links a:hover::after { width: 100%; }
+    .nav-links a.nav-cta::after { display: none; }
 
     .nav-cta {
       padding: 0.45rem 0.9rem;
       border-radius: 999px;
       border: 1px solid rgba(148, 163, 184, 0.5);
       background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.2), transparent 55%);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
+      display: inline-flex; align-items: center; gap: 0.45rem;
       font-size: 0.86rem;
-      color: var(--text-main);
+      color: var(--text-main) !important;
       cursor: pointer;
       transition: background 0.18s ease, transform 0.1s ease, box-shadow 0.18s ease;
       box-shadow: var(--shadow-subtle);
@@ -125,23 +112,9 @@
       box-shadow: 0 18px 40px rgba(15, 23, 42, 0.85);
     }
 
-    .nav-toggle {
-      display: none;
-      background: transparent;
-      border: none;
-      color: var(--text-main);
-      font-size: 1.3rem;
-      cursor: pointer;
-    }
+    .nav-toggle { display: none; background: transparent; border: none; color: var(--text-main); font-size: 1.3rem; cursor: pointer; }
 
-    .nav-links-mobile {
-      display: none;
-      flex-direction: column;
-      gap: 0.75rem;
-      padding-bottom: 0.8rem;
-      font-size: 0.92rem;
-    }
-
+    .nav-links-mobile { display: none; flex-direction: column; gap: 0.75rem; padding-bottom: 0.8rem; font-size: 0.92rem; }
     .nav-links-mobile a { color: var(--text-muted); }
     .nav-links-mobile a:hover { color: var(--text-main); }
     .nav-links-mobile.open { display: flex; }
@@ -157,9 +130,7 @@
     }
 
     .hero-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
+      display: inline-flex; align-items: center; gap: 0.4rem;
       padding: 0.15rem 0.6rem;
       border-radius: 999px;
       border: 1px solid rgba(148, 163, 184, 0.5);
@@ -175,25 +146,16 @@
       box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
     }
 
-    .hero-title {
-      font-size: 2.5rem;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 0.7rem;
-    }
+    .hero-title { font-size: 2.5rem; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 0.7rem; }
 
     .hero-title span.accent {
       background: linear-gradient(to right, #a855f7, #4f46e5, #22d3ee);
       -webkit-background-clip: text;
+      background-clip: text;
       color: transparent;
     }
 
-    .hero-subtitle {
-      color: var(--text-muted);
-      font-size: 0.98rem;
-      max-width: 560px;
-      margin-bottom: 1.5rem;
-    }
+    .hero-subtitle { color: var(--text-muted); font-size: 0.98rem; max-width: 580px; margin-bottom: 1.5rem; }
 
     .hero-meta { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 1.7rem; }
 
@@ -212,9 +174,7 @@
       border-radius: 999px;
       padding: 0.6rem 1.3rem;
       font-size: 0.9rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
+      display: inline-flex; align-items: center; gap: 0.5rem;
       cursor: pointer;
       border: 1px solid transparent;
       transition: transform 0.1s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
@@ -229,22 +189,9 @@
 
     .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 22px 55px rgba(79, 70, 229, 0.7); }
 
-    .btn-ghost {
-      background: transparent;
-      color: var(--text-muted);
-      border-color: rgba(148, 163, 184, 0.6);
-    }
-
-    .btn-ghost:hover {
-      background: rgba(15, 23, 42, 0.96);
-      border-color: rgba(148, 163, 184, 0.9);
-      color: var(--text-main);
-    }
-
+    .btn-ghost { background: transparent; color: var(--text-muted); border-color: rgba(148, 163, 184, 0.6); }
+    .btn-ghost:hover { background: rgba(15, 23, 42, 0.96); border-color: rgba(148, 163, 184, 0.9); color: var(--text-main); }
     .btn-primary span.icon, .btn-ghost span.icon { font-size: 1.05rem; }
-
-    .hero-secondary-text { margin-top: 0.8rem; font-size: 0.82rem; color: var(--text-muted); }
-    .hero-secondary-text span { color: #e5e7eb; font-weight: 500; }
 
     .hero-card {
       border-radius: var(--radius-xl);
@@ -259,8 +206,7 @@
 
     .hero-card::before {
       content: "";
-      position: absolute;
-      inset: 0;
+      position: absolute; inset: 0;
       background: radial-gradient(circle at 0 0, rgba(248, 250, 252, 0.08), transparent 55%);
       pointer-events: none;
     }
@@ -298,7 +244,6 @@
       background: rgba(15, 23, 42, 0.98);
       border: 1px solid rgba(148, 163, 184, 0.7);
       box-shadow: 0 18px 35px rgba(15, 23, 42, 0.95);
-      margin-bottom: 0.8rem;
     }
 
     .hero-highlight-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.35rem; }
@@ -315,8 +260,17 @@
 
     .hero-highlight-body { font-size: 0.8rem; color: var(--text-muted); }
 
-    .hero-stats { display: flex; justify-content: space-between; gap: 0.5rem; margin-top: 0.2rem; font-size: 0.75rem; color: var(--text-muted); }
-    .hero-stat-label { color: #e5e7eb; font-weight: 500; font-size: 0.78rem; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid rgba(55, 65, 81, 0.8);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+    .hero-stat-label { color: #e5e7eb; font-weight: 600; font-size: 0.85rem; }
 
     /* ===== Sections ===== */
     section {
@@ -327,65 +281,38 @@
     }
     section.visible { opacity: 1; transform: translateY(0); }
 
-    .section-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.2rem;
+    @media (prefers-reduced-motion: reduce) {
+      section { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
     }
 
+    .section-header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.2rem; }
     .section-title { font-size: 1.2rem; font-weight: 600; }
     .section-subtitle { font-size: 0.83rem; color: var(--text-muted); max-width: 520px; }
 
-    /* ===== About ===== */
-    .about-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.2fr);
-      gap: 1.6rem;
-    }
-
-    .about-card {
+    /* ===== Cards (shared) ===== */
+    .card {
       border-radius: var(--radius-lg);
       background: var(--bg-elevated);
       border: 1px solid var(--border-subtle);
       padding: 1rem;
       box-shadow: var(--shadow-subtle);
-      font-size: 0.9rem;
-      color: #d1d5db;
     }
 
-    .about-list {
-      list-style: none;
-      display: grid;
-      gap: 0.5rem;
-      margin-top: 0.4rem;
-    }
+    /* ===== About ===== */
+    .about-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.2fr); gap: 1.6rem; }
+    .about-card { font-size: 0.9rem; color: #d1d5db; }
+    .about-card p + p { margin-top: 0.9rem; }
 
-    .about-list li {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      font-size: 0.85rem;
-    }
-
-    .about-list-label { color: var(--text-muted); }
+    .about-list { list-style: none; display: grid; gap: 0.55rem; margin-top: 0.1rem; }
+    .about-list li { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; font-size: 0.85rem; }
+    .about-list-label { color: var(--text-muted); white-space: nowrap; }
     .about-list-value { font-weight: 500; text-align: right; }
 
     /* ===== Skills ===== */
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
-
-    .skill-card {
-      border-radius: var(--radius-lg);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      padding: 0.9rem;
-      box-shadow: var(--shadow-subtle);
-    }
-
-    .skill-card-title { font-size: 0.88rem; margin-bottom: 0.35rem; font-weight: 500; }
-
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .skill-card { padding: 0.9rem; }
+    .skill-card-title { font-size: 0.88rem; margin-bottom: 0.45rem; font-weight: 500; }
     .skill-chip-row { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 
     .skill-chip {
@@ -393,29 +320,11 @@
       padding: 0.18rem 0.6rem;
       border-radius: 999px;
       background: var(--chip-bg);
-      border: 1px solid rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(55, 65, 81, 0.85);
       color: var(--text-muted);
     }
 
     /* ===== Projects ===== */
-    .projects-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; font-size: 0.8rem; }
-
-    .filter-pill {
-      padding: 0.25rem 0.8rem;
-      border-radius: 999px;
-      border: 1px solid rgba(148, 163, 184, 0.7);
-      background: rgba(15, 23, 42, 0.96);
-      cursor: pointer;
-      color: var(--text-muted);
-      user-select: none;
-    }
-
-    .filter-pill.active {
-      background: var(--accent-soft);
-      color: #c7d2fe;
-      border-color: rgba(79, 70, 229, 0.9);
-    }
-
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
 
     .project-card {
@@ -424,8 +333,7 @@
       border: 1px solid rgba(55, 65, 81, 0.9);
       box-shadow: var(--shadow-subtle);
       padding: 0.95rem;
-      display: flex;
-      flex-direction: column;
+      display: flex; flex-direction: column;
       min-height: 205px;
       position: relative;
       overflow: hidden;
@@ -438,7 +346,8 @@
       box-shadow: 0 20px 55px rgba(15, 23, 42, 0.75);
     }
 
-    .project-label { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.35rem; }
+    .project-label { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.35rem; display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+
     .project-title { font-size: 1rem; font-weight: 600; margin-bottom: 0.4rem; letter-spacing: -0.01em; }
     .project-description { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 0.55rem; flex-grow: 1; }
 
@@ -453,13 +362,10 @@
     }
 
     .project-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; font-size: 0.77rem; color: var(--text-muted); }
-
     .project-links { display: flex; gap: 0.4rem; flex-wrap: wrap; }
 
     .project-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.25rem;
+      display: inline-flex; align-items: center; gap: 0.25rem;
       padding: 0.18rem 0.55rem;
       border-radius: 999px;
       border: 1px solid rgba(148, 163, 184, 0.8);
@@ -471,40 +377,51 @@
 
     .project-link:hover { background: rgba(15, 23, 42, 1); color: #e5e7eb; }
 
-    /* ===== Experience ===== */
-    .timeline { border-radius: var(--radius-lg); background: var(--bg-elevated); border: 1px solid var(--border-subtle); padding: 1rem; box-shadow: var(--shadow-subtle); }
-
+    /* ===== Experience / Education timeline ===== */
     .timeline-item {
       display: grid;
-      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-      gap: 0.6rem;
-      padding: 0.6rem 0;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      gap: 1rem;
+      padding: 0.85rem 0;
       border-bottom: 1px solid rgba(31, 41, 55, 0.7);
     }
 
+    .timeline-item:first-child { padding-top: 0; }
     .timeline-item:last-child { border-bottom: none; padding-bottom: 0; }
     .timeline-role { font-size: 0.9rem; font-weight: 600; }
     .timeline-company { font-size: 0.82rem; color: var(--text-muted); }
     .timeline-meta { font-size: 0.79rem; color: var(--text-muted); }
+    .timeline-current { color: #86efac; }
     .timeline-description { font-size: 0.82rem; color: var(--text-muted); }
+    .timeline-description ul { list-style: none; display: grid; gap: 0.3rem; }
+    .timeline-description li { position: relative; padding-left: 0.9rem; }
+    .timeline-description li::before { content: "•"; position: absolute; left: 0; color: #818cf8; }
+
+    .edu-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1.2rem; }
+
+    .cert-item { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.85rem; }
+    .cert-icon {
+      flex-shrink: 0;
+      width: 36px; height: 36px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(248, 113, 113, 0.45);
+      font-size: 1rem;
+    }
+    .cert-title { font-weight: 600; font-size: 0.88rem; }
+    .cert-meta { color: var(--text-muted); font-size: 0.78rem; }
+    .cert-item + .cert-item { margin-top: 0.9rem; }
 
     /* ===== Contact ===== */
     .contact-grid { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.6fr); gap: 1.5rem; }
-
-    .contact-card, .contact-side {
-      border-radius: var(--radius-lg);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-subtle);
-      padding: 1rem;
-      box-shadow: var(--shadow-subtle);
-      font-size: 0.87rem;
-    }
+    .contact-card, .contact-side { font-size: 0.87rem; }
+    .contact-side p + p { margin-top: 0.9rem; }
 
     .contact-line { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.45rem; }
     .contact-label { color: var(--text-muted); }
     .contact-value { font-weight: 500; word-break: break-all; text-align: right; }
 
-    .social-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+    .social-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
 
     .social-pill {
       padding: 0.25rem 0.7rem;
@@ -519,14 +436,15 @@
     .social-pill:hover { background: rgba(15, 23, 42, 1); color: #e5e7eb; }
 
     /* ===== Footer ===== */
-    .site-footer { padding: 1.8rem 0 2rem; font-size: 0.78rem; color: var(--text-muted); text-align: center; }
+    .site-footer { padding: 2.4rem 0 2rem; font-size: 0.78rem; color: var(--text-muted); text-align: center; }
     .site-footer span { color: #e5e7eb; }
 
     /* ===== Responsive ===== */
     @media (max-width: 900px) {
       .hero-inner { grid-template-columns: minmax(0, 1fr); }
       .hero { padding-top: 2.4rem; }
-      .about-grid, .contact-grid, .timeline-item { grid-template-columns: minmax(0, 1fr); }
+      .about-grid, .contact-grid, .edu-grid, .timeline-item { grid-template-columns: minmax(0, 1fr); }
+      .timeline-item { gap: 0.4rem; }
       .section-header { flex-direction: column; align-items: flex-start; }
     }
 
@@ -540,6 +458,8 @@
       .hero-card { margin-top: 1rem; }
       .hero-actions { flex-direction: column; align-items: stretch; }
       .btn-primary, .btn-ghost { width: 100%; justify-content: center; }
+      .about-list li { flex-direction: column; gap: 0.1rem; }
+      .about-list-value { text-align: left; }
     }
   </style>
 </head>
@@ -553,7 +473,7 @@
           <div class="logo-circle">MD</div>
           <div class="nav-title">
             <div class="nav-title-main">Mihir Digavalli</div>
-            <div class="nav-title-sub">Master’s Data & Knowledge Engineering</div>
+            <div class="nav-title-sub">Data Analyst · Risk Management @ E.ON</div>
           </div>
         </div>
 
@@ -562,6 +482,7 @@
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
           <a href="#contact">Contact</a>
           <a href="#contact" class="nav-cta">
             <span class="icon">📩</span>
@@ -569,7 +490,7 @@
           </a>
         </div>
 
-        <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleMobileNav()">☰</button>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav" onclick="toggleMobileNav()">☰</button>
       </nav>
 
       <div id="mobileNav" class="nav-links-mobile">
@@ -577,6 +498,7 @@
         <a href="#skills" onclick="toggleMobileNav()">Skills</a>
         <a href="#projects" onclick="toggleMobileNav()">Projects</a>
         <a href="#experience" onclick="toggleMobileNav()">Experience</a>
+        <a href="#education" onclick="toggleMobileNav()">Education</a>
         <a href="#contact" onclick="toggleMobileNav()">Contact</a>
       </div>
     </div>
@@ -591,7 +513,7 @@
           <div>
             <div class="hero-tag">
               <span class="hero-tag-dot"></span>
-              <span>Actively looking for Data / ML /  Software Engineer roles</span>
+              <span>Open to Data / BI / AI Engineer roles · full-time from Jan 2027</span>
             </div>
 
             <h1 class="hero-title">
@@ -599,18 +521,18 @@
             </h1>
 
             <p class="hero-subtitle">
-              Master’s student in <strong>Data &amp; Knowledge Engineering</strong> at
-              <strong>Otto von Guericke University Magdeburg</strong>, based in Berlin.
-              I build <strong>data products</strong> and <strong>AI systems</strong> that are reliable, measurable, and
-              easy for teams to use — from pipelines and dashboards to LLM agents.
+              <strong>Data Analyst in Risk Management at E.ON Energy Markets</strong> in Essen, and Master’s student in
+              <strong>Data &amp; Knowledge Engineering</strong> at <strong>Otto von Guericke University Magdeburg</strong>
+              (graduating April 2027). I build <strong>risk and pricing reporting</strong> that teams trust, and
+              <strong>agentic AI tools</strong> that take repetitive work off their plate.
             </p>
 
             <div class="hero-meta">
               <div class="meta-pill">
-                Focus: Data Engineering · Analytics · Human-centered AI · Software Engineering
+                Focus: Risk &amp; Pricing Analytics · BI · Agentic AI · Data Engineering
               </div>
               <div class="meta-pill">
-                Stack: Python · SQL · JavaScript · GCP/AWS · LangChain · Java
+                Stack: Python · SQL · Power BI/DAX · Snowflake · Databricks · LangGraph
               </div>
             </div>
 
@@ -631,34 +553,42 @@
               <div class="avatar-circle">MD</div>
               <div>
                 <div class="avatar-meta-title">Mihir Digavalli</div>
-                <div class="avatar-meta-sub">Berlin · Data &amp; AI · Cloud</div>
+                <div class="avatar-meta-sub">Essen · Energy Markets · Data &amp; AI</div>
               </div>
             </div>
 
             <div class="hero-tech-tags">
               <span class="tech-chip">Python</span>
               <span class="tech-chip">SQL</span>
-              <span class="tech-chip">Power BI</span>
-              <span class="tech-chip"> React.js </span>
-              <span class="tech-chip">AWS</span>
-              <span class="tech-chip">LangChain</span>
-              <span class="tech-chip"> JavaScript</span>
-              <span class="tech-chip">Java</span>
+              <span class="tech-chip">Power BI · DAX</span>
+              <span class="tech-chip">Snowflake</span>
+              <span class="tech-chip">Databricks</span>
+              <span class="tech-chip">LangGraph</span>
+              <span class="tech-chip">MCP</span>
+              <span class="tech-chip">Streamlit</span>
             </div>
 
             <div class="hero-highlight-card">
               <div class="hero-highlight-header">
                 <div class="hero-highlight-title">Recent highlight</div>
-                <div class="hero-highlight-badge">Impact</div>
+                <div class="hero-highlight-badge">New · Dec 2026</div>
               </div>
               <div class="hero-highlight-body">
-                Built <strong>8+ Power BI dashboards</strong> and improved reporting efficiency by
-                <strong>~40%</strong> for product &amp; business teams; also shipping LLM agent demos (Hugging Face).
+                Passed the <strong>Databricks Certified Data Engineer Associate</strong> exam. Also built
+                <strong>Sidekick</strong>, an autonomous LangGraph agent with a self-evaluating loop, tools and memory.
               </div>
               <div class="hero-stats">
                 <div>
                   <div class="hero-stat-label">3+ yrs</div>
                   <div>Data &amp; software</div>
+                </div>
+                <div>
+                  <div class="hero-stat-label">~30</div>
+                  <div>Risk reports monitored</div>
+                </div>
+                <div>
+                  <div class="hero-stat-label">Go-to</div>
+                  <div>AI resource for team</div>
                 </div>
               </div>
             </div>
@@ -678,45 +608,43 @@
         </div>
 
         <div class="about-grid">
-          <div class="about-card">
+          <div class="card about-card">
             <p>
-              I’m a <strong>Master’s student in Data &amp; Knowledge Engineering</strong> with hands-on experience in
-              <strong> building reliable software applications, analytics, dashboards, data modeling, and AI workflows</strong>.
-              I enjoy building systems that make teams faster: clean datasets, clear KPIs, and reliable AI tools.
+              I build <strong>risk and pricing reporting</strong> for E.ON Energy Markets in Power BI and Snowflake, and
+              before that worked in analytics at Sofatutor, DBS Bank and ADP.
             </p>
-            <br />
             <p>
-              My recent work includes product analytics and reporting at Sofatutor, regulatory and management reporting
-              in finance at DBS, and software engineering foundations at ADP.
-            </p>
-            <br />
-            <p>
-             I’m particularly interested in agentic AI, building agents and automations that turn repetitive workflows into reliable systems. 
-              I’ve built several AI automations (research, extraction, summarisation, and routing) and can share demos or walkthroughs upon request.
+              Alongside that, I build <strong>agentic AI systems</strong> with LangGraph, MCP and RAG, and my Master’s
+              thesis applies RAG and uncertainty-aware reasoning to <strong>cyber risk assessment</strong>. I care about
+              tools that are reliable, explainable and actually used.
             </p>
           </div>
 
-          <div class="about-card">
+          <div class="card about-card">
             <ul class="about-list">
               <li>
                 <span class="about-list-label">Location</span>
-                <span class="about-list-value">Berlin, Germany</span>
+                <span class="about-list-value">Essen, Germany (NRW)</span>
               </li>
               <li>
-                <span class="about-list-label">Primary strengths</span>
-                <span class="about-list-value">Analytics · Software Engineering · Data Engineering</span>
+                <span class="about-list-label">Current role</span>
+                <span class="about-list-value">Data Analyst (Working Student), E.ON</span>
               </li>
               <li>
-                <span class="about-list-label">Tools</span>
-                <span class="about-list-value">Python · SQL · Java · Google BigQuery · AWS</span>
+                <span class="about-list-label">Certified</span>
+                <span class="about-list-value">Databricks Data Engineer Associate</span>
               </li>
               <li>
                 <span class="about-list-label">Open to</span>
-                <span class="about-list-value">Data / Analytics / Software Engineer / DevOps Roles </span>
+                <span class="about-list-value">Data Analyst / Data Engineer / AI Engineer roles</span>
+              </li>
+              <li>
+                <span class="about-list-label">Available</span>
+                <span class="about-list-value">Full-time from January 2027</span>
               </li>
               <li>
                 <span class="about-list-label">Languages</span>
-                <span class="about-list-value">English (C1) · German (B1)</span>
+                <span class="about-list-value">English (C1) · German (B2)</span>
               </li>
             </ul>
           </div>
@@ -730,54 +658,68 @@
         <div class="section-header">
           <h2 class="section-title">Skills</h2>
           <p class="section-subtitle">
-            
+            Tools I use at work and in my own projects.
           </p>
         </div>
 
         <div class="skills-grid">
-          <div class="skill-card">
-            <div class="skill-card-title">Core</div>
+          <div class="card skill-card">
+            <div class="skill-card-title">Core &amp; Engineering</div>
             <div class="skill-chip-row">
               <span class="skill-chip">Python</span>
               <span class="skill-chip">SQL</span>
-              <span class="skill-chip"> Java</span>
-             <span class="skill-chip"> JavaScript </span> 
-              <span class="skill-chip"> Docker</span>
-              <span class="skill-chip"> Kubernetes</span>
-              <span class="skill-chip"> Github Actions </span>
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip">Docker</span>
+              <span class="skill-chip">Git / GitHub Actions</span>
             </div>
           </div>
 
-          <div class="skill-card">
-            <div class="skill-card-title">Analytics & BI</div>
+          <div class="card skill-card">
+            <div class="skill-card-title">Analytics &amp; BI</div>
             <div class="skill-chip-row">
               <span class="skill-chip">Power BI</span>
-              <span class="skill-chip"> MS Excel</span>
-              <span class="skill-chip">Amplitude</span>
-              <span class="skill-chip">Tableau</span>
-              <span class="skill-chip">Google sheets</span>
+              <span class="skill-chip">DAX</span>
+              <span class="skill-chip">Streamlit</span>
+              <span class="skill-chip">MS Excel</span>
             </div>
           </div>
 
-          <div class="skill-card">
-            <div class="skill-card-title">Cloud & Data</div>
+          <div class="card skill-card">
+            <div class="skill-card-title">Cloud &amp; Data Platforms</div>
             <div class="skill-chip-row">
+              <span class="skill-chip">Snowflake</span>
+              <span class="skill-chip">Databricks</span>
+              <span class="skill-chip">Microsoft Fabric</span>
+              <span class="skill-chip">BigQuery</span>
               <span class="skill-chip">GCP</span>
               <span class="skill-chip">AWS</span>
-              <span class="skill-chip">Databricks</span>
-              <span class="skill-chip">Azure</span>
-              <span class="skill-chip">Snowflake</span>
             </div>
           </div>
 
-          <div class="skill-card">
-            <div class="skill-card-title"> Artificial Intelligence</div>
+          <div class="card skill-card">
+            <div class="skill-card-title">AI &amp; Machine Learning</div>
             <div class="skill-chip-row">
+              <span class="skill-chip">LangGraph</span>
               <span class="skill-chip">LangChain</span>
+              <span class="skill-chip">MCP</span>
+              <span class="skill-chip">RAG</span>
               <span class="skill-chip">OpenAI Agents SDK</span>
               <span class="skill-chip">Gemini API</span>
+              <span class="skill-chip">Ollama</span>
+              <span class="skill-chip">Qdrant</span>
+              <span class="skill-chip">PyTorch</span>
               <span class="skill-chip">scikit-learn</span>
             </div>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-card-title">Domain</div>
+            <div class="skill-chip-row">
+              <span class="skill-chip">Energy markets</span>
+              <span class="skill-chip">Price forward curves</span>
+              <span class="skill-chip">Market &amp; credit risk</span>
+              <span class="skill-chip">Counterparty exposure</span>
+              <span class="skill-chip">Regulatory reporting</span>
             </div>
           </div>
         </div>
@@ -789,25 +731,98 @@
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Selected Projects</h2>
-        </div>
-
-        <!-- Filters (visual only) -->
-        <div class="projects-filters">
-          <span class="filter-pill active">All</span>
-          <span class="filter-pill">LLM Agents</span>
-          <span class="filter-pill">GenAI Analytics</span>
-          <span class="filter-pill">Data / BI</span>
+          <p class="section-subtitle">
+            Agentic AI builds, thesis research and risk reporting.
+          </p>
         </div>
 
         <div class="projects-grid">
-          <!-- NEW: Deep Research Agent -->
+          <!-- Sidekick -->
           <article class="project-card">
-            <div class="project-label">LLM Agents · Deployment</div>
+            <div class="project-label">Agentic AI · LangGraph</div>
+            <h3 class="project-title">Sidekick – Autonomous LangGraph Agent</h3>
+            <p class="project-description">
+              An autonomous assistant that plans, uses tools and checks its own work. An
+              <strong>evaluator–optimizer loop</strong> reviews each answer against success criteria and retries until it
+              passes; <strong>checkpointer memory</strong> keeps context across turns. Ships with a Gradio UI and a FastAPI endpoint.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">LangGraph</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Gradio</span>
+              <span class="project-tag">FastAPI</span>
+            </div>
+            <div class="project-meta">
+              <span>Dec 2026</span>
+              <div class="project-links">
+                <!-- Add the GitHub link once the repo is public:
+                <a href="https://github.com/YOUR-USERNAME/sidekick" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <span>Code</span> <span>🐙</span>
+                </a> -->
+                <a href="#contact" class="project-link">
+                  <span>Ask for demo</span> <span>💬</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Add the MCP Trading Floor project here once it's finished and on GitHub -->
+
+          <!-- Hackathon -->
+          <article class="project-card">
+            <div class="project-label">Hackathon · E.ON EEM AI Hackathon</div>
+            <h3 class="project-title">Electricity Trading Simulation Game</h3>
+            <p class="project-description">
+              Built at E.ON Energy Markets’ internal AI hackathon (Nov 2026): a game where players trade electricity
+              in <strong>single- and multiplayer modes</strong>, reacting to a <strong>live news feed</strong> that moves prices.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">GenAI</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Energy trading</span>
+            </div>
+            <div class="project-meta">
+              <span>Nov 2026</span>
+              <div class="project-links">
+                <a href="#contact" class="project-link">
+                  <span>Ask for walkthrough</span> <span>💬</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Thesis -->
+          <article class="project-card">
+            <div class="project-label">Master’s Thesis · RAG · Cyber Risk</div>
+            <h3 class="project-title">CUE-Enhanced Enterprise Digital Twin</h3>
+            <p class="project-description">
+              Builds structured digital twins of companies from corporate documents with a RAG pipeline, then uses
+              <strong>Confidence, Uncertainty and Evidence (CUE)</strong> as the backbone of the twin, so cyber risk
+              assessments say how sure they are and why.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">LangChain</span>
+              <span class="project-tag">Qdrant</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">Ollama</span>
+            </div>
+            <div class="project-meta">
+              <span>OVGU · 2026–27</span>
+              <div class="project-links">
+                <a href="#education" class="project-link">
+                  <span>Details</span> <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deep Research Agent -->
+          <article class="project-card">
+            <div class="project-label">Agentic AI · Deployment</div>
             <h3 class="project-title">Deep Research Agent (OpenAI + Gemini)</h3>
             <p class="project-description">
-              Built a multi-step research agent that decomposes complex questions, runs structured sub-tasks,
-              and synthesizes results. Integrated <strong>OpenAI</strong> and <strong>Gemini</strong> for cross-model
-              validation and deployed a live demo on Hugging Face.
+              A multi-step research agent that breaks complex questions into structured sub-tasks and synthesises the
+              results. Uses <strong>OpenAI</strong> and <strong>Gemini</strong> for cross-model validation, with a live demo on Hugging Face.
             </p>
             <div class="project-tags">
               <span class="project-tag">OpenAI Agents SDK</span>
@@ -816,90 +831,35 @@
               <span class="project-tag">Hugging Face</span>
             </div>
             <div class="project-meta">
-              <span>Human-centered AI</span>
+              <span>Live demo</span>
               <div class="project-links">
                 <a href="https://huggingface.co/spaces/sooraj190/DeepResearchagent" class="project-link" target="_blank" rel="noopener noreferrer">
                   <span>Demo</span> <span>🚀</span>
                 </a>
-                <!-- Optional: add your GitHub repo link -->
-                <!-- <a href="https://github.com/yourname/deep-research-agent" class="project-link" target="_blank" rel="noopener noreferrer">
-                  <span>Code</span> <span>🐙</span>
-                </a> -->
               </div>
             </div>
           </article>
 
-          <!-- NEW: GenAI Stock Portfolio Analysis -->
+          <!-- E.ON risk reporting -->
           <article class="project-card">
-            <div class="project-label">GenAI · Decision Support</div>
-            <h3 class="project-title">AI-Assisted Stock Portfolio Analysis</h3>
+            <div class="project-label">Data / BI · E.ON Risk Management</div>
+            <h3 class="project-title">Exposure &amp; Risk Reporting (Power BI)</h3>
             <p class="project-description">
-              Created a Generative AI–assisted workflow that combines structured market data with natural-language
-              explanations. Designed prompts to summarize portfolio behavior, highlight risks, and communicate
-              limitations — using AI as <strong>decision support</strong>, not automation.
-            </p>
-            <div class="project-tags">
-              <span class="project-tag">Python</span>
-              <span class="project-tag">yfinance</span>
-              <span class="project-tag">LangChain</span>
-              <span class="project-tag">Matplotlib</span>
-            </div>
-            <div class="project-meta">
-              <span>Explainability-first</span>
-              <div class="project-links">
-                <!-- Replace with your repo/notebook link if you have it public -->
-                <!-- <a href="https://github.com/yourname/ai-portfolio-analysis" class="project-link" target="_blank" rel="noopener noreferrer">
-                  <span>Code</span> <span>🐙</span>
-                </a> -->
-                <a href="#contact" class="project-link">
-                  <span>Ask for walkthrough</span> <span>💬</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Existing (keep or replace) -->
-          <article class="project-card">
-            <div class="project-label">AI Workflow Automation</div>
-            <h3 class="project-title">AI Workflow Automation (LangChain + FastAPI)</h3>
-            <p class="project-description">
-              Built an AI-powered document analysis pipeline using <strong>Python, LangChain, FastAPI</strong>.
-              Ingests documents, extracts structured fields, and exposes results via an API for downstream automation.
-            </p>
-            <div class="project-tags">
-              <span class="project-tag">Python</span>
-              <span class="project-tag">LangChain</span>
-              <span class="project-tag">FastAPI</span>
-              <span class="project-tag">Docker</span>
-            </div>
-            <div class="project-meta">
-              <span>Automation</span>
-              <div class="project-links">
-                <a href="#contact" class="project-link">
-                  <span>Share code</span> <span>📩</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-label">Dashboards · Analytics</div>
-            <h3 class="project-title">KPI Dashboards for Product Teams (Power BI)</h3>
-            <p class="project-description">
-              Designed dashboards to track operational and product KPIs with consistent definitions, enabling faster
-              reporting and clearer decision-making across stakeholders.
+              A counterparty exposure report that splits <strong>daily MtM and settlement exposure changes</strong> into
+              price, volume and delivery effects, plus a <strong>refresh-monitoring dashboard</strong> covering ~30 risk
+              reports, so the team sees why numbers moved and when a report goes stale.
             </p>
             <div class="project-tags">
               <span class="project-tag">Power BI</span>
-              <span class="project-tag">SQL</span>
-              <span class="project-tag">BigQuery</span>
-              <span class="project-tag">Data Quality</span>
+              <span class="project-tag">DAX</span>
+              <span class="project-tag">Snowflake SQL</span>
+              <span class="project-tag">Python</span>
             </div>
             <div class="project-meta">
-              <span>Metrics</span>
+              <span>Credit &amp; market risk</span>
               <div class="project-links">
                 <a href="#experience" class="project-link">
-                  <span>See impact</span> <span>↗</span>
+                  <span>See role</span> <span>↗</span>
                 </a>
               </div>
             </div>
@@ -918,7 +878,23 @@
           </p>
         </div>
 
-        <div class="timeline">
+        <div class="card timeline">
+          <div class="timeline-item">
+            <div>
+              <div class="timeline-role">Working Student · Data Analyst, Risk Management</div>
+              <div class="timeline-company">E.ON Energy Markets · Essen, Germany</div>
+              <div class="timeline-meta"><span class="timeline-current">●</span> Apr 2026 – present</div>
+            </div>
+            <div class="timeline-description">
+              <ul>
+                <li>Develop Power BI reports (DAX, Snowflake SQL) for pricing, market risk and credit risk, including a counterparty exposure explain report.</li>
+                <li>Monitor daily price forward curve (PFC) changes against market benchmarks and flag unusual moves.</li>
+                <li>Built a refresh-monitoring dashboard covering ~30 Market and Credit Risk reports.</li>
+                <li>Act as the team’s AI resource; run hands-on AI and Streamlit-in-Snowflake sessions for colleagues.</li>
+              </ul>
+            </div>
+          </div>
+
           <div class="timeline-item">
             <div>
               <div class="timeline-role">Working Student · Data Engineering &amp; Analytics</div>
@@ -926,21 +902,25 @@
               <div class="timeline-meta">Nov 2024 – Nov 2025</div>
             </div>
             <div class="timeline-description">
-              • Built 8+ dashboards and improved reporting efficiency by ~40%.<br/>
-              • Analyzed large-scale datasets (subscriptions, usage, paid ads) and supported product decisions.<br/>
-              • Delivered consistent KPI reporting with a focus on clarity, traceability, and data quality.
+              <ul>
+                <li>Built 8+ Power BI dashboards and improved reporting efficiency by ~40% for product and business teams.</li>
+                <li>Analysed large-scale datasets (subscriptions, usage, paid ads) in BigQuery to support product decisions.</li>
+                <li>Delivered consistent KPI reporting with a focus on clarity, traceability and data quality.</li>
+              </ul>
             </div>
           </div>
 
           <div class="timeline-item">
             <div>
               <div class="timeline-role">Data Analyst · Investment &amp; Trading Technology</div>
-              <div class="timeline-company">DBS Bank · India</div>
+              <div class="timeline-company">DBS Bank · Hyderabad, India</div>
               <div class="timeline-meta">Jul 2022 – Mar 2024</div>
             </div>
             <div class="timeline-description">
-              • Built SQL workflows and reporting outputs for risk, regulatory, and management reporting.<br/>
-              • Improved trust in reports by resolving inconsistencies and strengthening audit readiness.
+              <ul>
+                <li>Built SQL workflows and reporting outputs for risk, regulatory and management reporting.</li>
+                <li>Improved trust in reports by resolving inconsistencies and strengthening audit readiness.</li>
+              </ul>
             </div>
           </div>
 
@@ -951,9 +931,68 @@
               <div class="timeline-meta">Jun 2021 – Oct 2021</div>
             </div>
             <div class="timeline-description">
-              • Worked with Java, SQL, and JavaScript to implement and enhance backend and application logic. </br>
-              • Collaborated in Agile teams, participating in sprint planning, code reviews, and bug fixing. </br>
-              • Assisted in writing clean, maintainable, and well-documented code following engineering standards.
+              <ul>
+                <li>Worked with Java, SQL and JavaScript to implement and enhance backend and application logic.</li>
+                <li>Collaborated in Agile teams: sprint planning, code reviews and bug fixing.</li>
+                <li>Wrote clean, maintainable, well-documented code following engineering standards.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="card timeline">
+            <div class="timeline-item">
+              <div>
+                <div class="timeline-role">M.Sc. Data &amp; Knowledge Engineering</div>
+                <div class="timeline-company">Otto von Guericke University Magdeburg</div>
+                <div class="timeline-meta">Mar 2024 – Apr 2027 (expected)</div>
+              </div>
+              <div class="timeline-description">
+                <ul>
+                  <li>Thesis: <em>CUE-Enhanced Enterprise Digital Twin for Reliable Cyber Risk Assessment</em> (supervisor: Dr. Massimiliano Tarquini).</li>
+                  <li>Coursework: Machine Learning, Data Mining I &amp; II, AI-Based Decision Support.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div>
+                <div class="timeline-role">B.Tech. Computer Science</div>
+                <div class="timeline-company">CVR College of Engineering · Hyderabad, India</div>
+                <div class="timeline-meta">2018 – 2022</div>
+              </div>
+              <div class="timeline-description">
+                <ul>
+                  <li>Foundations in algorithms, databases and software engineering.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="cert-item">
+              <div class="cert-icon">🧱</div>
+              <div>
+                <div class="cert-title">Databricks Certified Data Engineer Associate</div>
+                <div class="cert-meta">Databricks · December 2026</div>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon">🇩🇪</div>
+              <div>
+                <div class="cert-title">German – B2</div>
+                <div class="cert-meta">Working towards C1</div>
+              </div>
             </div>
           </div>
         </div>
@@ -971,44 +1010,38 @@
         </div>
 
         <div class="contact-grid">
-          <div class="contact-card">
+          <div class="card contact-card">
             <div class="contact-line">
               <span class="contact-label">Email</span>
               <a href="mailto:mihirdigavalli2014@gmail.com" class="contact-value">mihirdigavalli2014@gmail.com</a>
             </div>
             <div class="contact-line">
               <span class="contact-label">Phone</span>
-              <span class="contact-value">+49 1556 0024775</span>
+              <a href="tel:+4915560024775" class="contact-value">+49 1556 0024775</a>
             </div>
             <div class="contact-line">
               <span class="contact-label">Location</span>
-              <span class="contact-value">Berlin, Germany</span>
+              <span class="contact-value">Essen, Germany</span>
             </div>
 
             <div class="social-row">
-              <a href="https://linkedin.com/in/mihirdigavalli" target="_blank" rel="noopener noreferrer" class="social-pill">
-                LinkedIn
-              </a>
-              <a href="https://mihir-ai.github.io/" target="_blank" rel="noopener noreferrer" class="social-pill">
-                Portfolio
-              </a>
-              <a href="https://huggingface.co/spaces/sooraj190/DeepResearchagent" target="_blank" rel="noopener noreferrer" class="social-pill">
-                Hugging Face Demo
-              </a>
-              <!-- Optional: add GitHub -->
-              <!-- <a href="https://github.com/yourname" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a> -->
+              <a href="https://linkedin.com/in/mihirdigavalli" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+              <a href="https://mihir-ai.github.io/" target="_blank" rel="noopener noreferrer" class="social-pill">Portfolio</a>
+              <a href="https://huggingface.co/spaces/sooraj190/DeepResearchagent" target="_blank" rel="noopener noreferrer" class="social-pill">Hugging Face Demo</a>
+              <!-- Add GitHub once Sidekick and the MCP project are public:
+              <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a> -->
             </div>
           </div>
 
-          <aside class="contact-side">
+          <aside class="card contact-side">
             <p>
-              I’m particularly interested in roles where I can combine <strong>analytics + engineering</strong> with
-              <strong>human-centered AI</strong> — building tools that teams can trust and actually use.
+              I’m most interested in roles that combine <strong>analytics and engineering</strong> with
+              <strong>agentic AI</strong>: building data products and AI tools that teams can trust and actually use,
+              ideally in energy, finance or risk.
             </p>
-            <br />
             <p>
-              Best way to reach me: email or LinkedIn. I can share a quick demo walkthrough for the
-              Deep Research Agent and the GenAI portfolio project.
+              Best way to reach me: email or LinkedIn. I’m happy to walk you through Sidekick, the Deep Research Agent
+              or my thesis work.
             </p>
           </aside>
         </div>
@@ -1030,25 +1063,27 @@
     // Mobile nav toggle
     function toggleMobileNav() {
       const mobileNav = document.getElementById("mobileNav");
-      mobileNav.classList.toggle("open");
+      const isOpen = mobileNav.classList.toggle("open");
+      document.querySelector(".nav-toggle").setAttribute("aria-expanded", String(isOpen));
     }
 
     // Scroll reveal for sections
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.15 }
-    );
-
-    document.querySelectorAll("section").forEach((section) => {
-      observer.observe(section);
-    });
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      document.querySelectorAll("section").forEach((section) => observer.observe(section));
+    } else {
+      document.querySelectorAll("section").forEach((section) => section.classList.add("visible"));
+    }
   </script>
 </body>
 </html>
